@@ -3,9 +3,8 @@ name: Keep Alive
 on:
   workflow_dispatch:
   schedule:
-    # Run every 5 days at 00:00 UTC to keep the repository active
-    # Note: */N in day-of-month means "every Nth day", not "every N days"
-    - cron: '0 0 */5 * *'
+    # Run daily at 00:00 UTC to keep the repository active and re-register schedules
+    - cron: '0 0 * * *'
 
 jobs:
   keep-alive:

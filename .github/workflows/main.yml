@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     # 02:00 UTC = 10:00 Beijing time, after arXiv's daily announcement
+    # (re-registered schedule)
     - cron: '0 2 * * *'
 
 jobs:
